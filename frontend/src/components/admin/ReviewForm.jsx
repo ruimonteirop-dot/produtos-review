@@ -16,6 +16,21 @@ const init = (r) => ({
   summary: r?.summary || "", pros: (r?.pros || []).join("\n"), cons: (r?.cons || []).join("\n"),
   specs: (r?.specs || []).map((s) => `${s.label}: ${s.value}`).join("\n"),
   photos: r?.photos || [], price_url: r?.price_url || "", published: r?.published ?? true, featured: r?.featured ?? false,
+  es: initTr(r?.translations?.es),
+});
+
+// Tradução espanhola: campos vazios mostram o texto em português no site.
+function initTr(t) {
+  return {
+    name: t?.name || "", category: t?.category || "", tag: t?.tag || "", summary: t?.summary || "", body: t?.body || "",
+    pros: (t?.pros || []).join("\n"), cons: (t?.cons || []).join("\n"),
+    specs: (t?.specs || []).map((s) => `${s.label}: ${s.value}`).join("\n"),
+    photo_labels: (t?.photo_labels || []).join("\n"),
+  };
+}
+const trOut = (t) => ({
+  name: t.name.trim(), category: t.category.trim(), tag: t.tag.trim(), summary: t.summary.trim(), body: t.body,
+  pros: lines(t.pros), cons: lines(t.cons), specs: toSpecs(t.specs), photo_labels: t.photo_labels.split("\n").map((s) => s.trim()),
 });
 
 const inputCls = "w-full bg-transparent border-b border-[var(--line)] focus:border-[var(--ink)] py-2.5 outline-none transition-colors";
@@ -47,11 +62,16 @@ export const ReviewForm = ({ review, categories, onSaved, onCancel }) => {
   const [f, setF] = useState(() => init(review));
   const [busy, setBusy] = useState(false);
   const set = (k) => (e) => setF((s) => ({ ...s, [k]: e?.target ? e.target.value : e }));
+  const setEs = (k) => (e) => setF((s) => ({ ...s, es: { ...s.es, [k]: e.target.value } }));
+  const [tab, setTab] = useState("pt");
 
   const submit = async (e) => {
     e.preventDefault();
     setBusy(true);
-    const body = { ...f, score: f.score === "" || f.score === null ? null : Number(f.score), pros: lines(f.pros), cons: lines(f.cons), specs: toSpecs(f.specs) };
+    const { es, ...rest } = f;
+    const translations = { ...(review?.translations || {}) };
+    if (es.body.trim() || es.summary.trim() || es.name.trim()) translations.es = trOut(es); else delete translations.es;
+    const body = { ...rest, score: f.score === "" || f.score === null ? null : Number(f.score), pros: lines(f.pros), cons: lines(f.cons), specs: toSpecs(f.specs), translations };
     try {
       const { data } = review ? await api.put(`/admin/reviews/${review.id}`, body) : await api.post("/admin/reviews", body);
       toast.success(review ? "Alterações guardadas" : "Review criada");
@@ -70,7 +90,35 @@ export const ReviewForm = ({ review, categories, onSaved, onCancel }) => {
         <button type="button" data-testid="form-cancel-button" onClick={onCancel} className="text-sm text-[var(--muted)] hover:text-[var(--ink)]">Fechar</button>
       </div>
 
-      <div className="mt-8 space-y-7">
+      <div role="tablist" aria-label="Língua" className="mt-6 inline-flex rounded-full border border-[var(--line)] p-1 text-sm">
+        {[["pt", "Português"], ["es", "Español"]].map(([k, label]) => (
+          <button key={k} type="button" role="tab" aria-selected={tab === k} data-testid={`form-tab-${k}`} onClick={() => setTab(k)}
+            className={`rounded-full px-4 py-1.5 transition-colors ${tab === k ? "bg-[var(--ink)] text-[var(--on-ink)]" : "text-[var(--muted)] hover:text-[var(--ink)]"}`}>
+            {label}
+          </button>
+        ))}
+      </div>
+
+      {tab === "es" && (
+        <div data-testid="form-es-panel" className="mt-8 space-y-7">
+          <p className="text-sm text-[var(--muted)]">Versão em espanhol, publicada em /es/reviews/{f.slug || "…"}. Fotos, nota, link e opções são os mesmos do português. Um campo vazio mostra o texto em português; sem texto da review, a página em espanhol não é criada.</p>
+          <Field label="Nombre del producto"><input data-testid="form-es-name" value={f.es.name} onChange={setEs("name")} className={inputCls} placeholder={f.name} /></Field>
+          <div className="grid sm:grid-cols-2 gap-7">
+            <Field label="Categoría"><input data-testid="form-es-category" value={f.es.category} onChange={setEs("category")} className={inputCls} placeholder={f.category} /></Field>
+            <Field label="Etiqueta"><input data-testid="form-es-tag" value={f.es.tag} onChange={setEs("tag")} className={inputCls} placeholder={f.tag} /></Field>
+          </div>
+          <Field label="Resumen"><textarea data-testid="form-es-summary" rows={3} value={f.es.summary} onChange={setEs("summary")} className={`${inputCls} resize-none`} /></Field>
+          <div className="grid sm:grid-cols-2 gap-7">
+            <Field label="Pros" hint="Uno por línea."><textarea data-testid="form-es-pros" rows={4} value={f.es.pros} onChange={setEs("pros")} className={`${inputCls} resize-none`} /></Field>
+            <Field label="Contras" hint="Uno por línea."><textarea data-testid="form-es-cons" rows={4} value={f.es.cons} onChange={setEs("cons")} className={`${inputCls} resize-none`} /></Field>
+          </div>
+          <Field label="Texto de la review" hint="Mismo formato: ## Título, ### Subtítulo, - lista, **negrita**."><textarea data-testid="form-es-body" rows={16} value={f.es.body} onChange={setEs("body")} className={`${inputCls} font-mono text-sm`} /></Field>
+          <Field label="Ficha técnica" hint="Una por línea:  Característica: Valor"><textarea data-testid="form-es-specs" rows={4} value={f.es.specs} onChange={setEs("specs")} className={`${inputCls} resize-none`} /></Field>
+          <Field label="Pies de foto" hint="Uno por línea, en el mismo orden que las fotos."><textarea data-testid="form-es-photo-labels" rows={4} value={f.es.photo_labels} onChange={setEs("photo_labels")} className={`${inputCls} resize-none`} /></Field>
+        </div>
+      )}
+
+      <div className={`mt-8 space-y-7 ${tab === "es" ? "hidden" : ""}`}>
         <Field group label="Fotos" hint="A primeira foto é a principal. Podes carregar várias de uma vez ou colar o endereço.">
           <div className="mt-3"><PhotoUploader photos={f.photos} onChange={set("photos")} /></div>
         </Field>

@@ -2,11 +2,36 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "rewrites": [
-    { "source": "/admin/:path*", "destination": "/spa" },
-    { "source": "/admin", "destination": "/spa" },
-    { "source": "/reviews/:slug", "destination": "/spa" }
+    {
+      "source": "/admin/:path*",
+      "destination": "/spa"
+    },
+    {
+      "source": "/admin",
+      "destination": "/spa"
+    },
+    {
+      "source": "/reviews/:slug",
+      "destination": "/spa"
+    },
+    {
+      "source": "/es/reviews/:slug",
+      "destination": "/spa"
+    },
+    {
+      "source": "/es",
+      "destination": "/spa"
+    }
   ],
   "headers": [
-    { "source": "/products/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }] }
+    {
+      "source": "/products/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    }
   ]
 }

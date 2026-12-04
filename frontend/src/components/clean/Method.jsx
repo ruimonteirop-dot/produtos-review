@@ -1,16 +1,18 @@
-import { METHOD } from "../../data/reviews";
 import { Reveal, Label } from "./Base";
+import { useT } from "../../lib/i18n";
 
-export const Method = () => (
+export const Method = () => {
+  const T = useT();
+  return (
   <section id="metodo" data-testid="methodology-section" className="py-24 sm:py-36 border-t border-[var(--line)]">
     <div className="mx-auto max-w-7xl px-5 sm:px-8 grid lg:grid-cols-12 gap-12">
       <Reveal className="lg:col-span-5">
-        <Label n="03">Como eu avalio</Label>
-        <h2 className="font-display tracking-[-0.03em] text-4xl sm:text-6xl mt-6 leading-[1.02]">Quatro regras, <em className="font-serif text-[var(--muted)]">tudo às claras.</em></h2>
-        <p className="mt-6 max-w-sm text-[var(--muted)] leading-relaxed">Todas as reviews seguem o mesmo caminho, da caixa ao veredicto. Assim comparas produtos com a mesma bitola.</p>
+        <Label n="03">{T.methodLabel}</Label>
+        <h2 className="font-display tracking-[-0.03em] text-4xl sm:text-6xl mt-6 leading-[1.02]">{T.methodTitleA} <em className="font-serif text-[var(--muted)]">{T.methodTitleB}</em></h2>
+        <p className="mt-6 max-w-sm text-[var(--muted)] leading-relaxed">{T.methodText}</p>
       </Reveal>
       <div className="lg:col-span-6 lg:col-start-7">
-        {METHOD.map((m, i) => (
+        {T.method.map((m, i) => (
           <Reveal key={m.n} delay={i * 0.06}>
             <div data-testid={`method-step-${m.n}`} className="group grid grid-cols-[3.5rem_1fr] gap-4 border-t border-[var(--line)] py-7 last:border-b">
               <span className="font-display text-sm text-[var(--muted)] pt-1.5 group-hover:text-[var(--accent)] transition-colors">{m.n}</span>
@@ -25,3 +27,4 @@ export const Method = () => (
     </div>
   </section>
 );
+};

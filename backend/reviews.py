@@ -1,11 +1,13 @@
 import asyncio
+import json
 import logging
 import os
 import re
 import unicodedata
 import uuid
 from datetime import datetime, timezone
-from typing import List, Optional
+from pathlib import Path
+from typing import Dict, List, Optional
 
 import requests
 from fastapi import APIRouter, Depends, File, HTTPException, Response, UploadFile
@@ -31,6 +33,22 @@ class Spec(BaseModel):
     value: str
 
 
+class Translation(BaseModel):
+    """Versão noutra língua. Campos vazios usam o texto em português."""
+    name: str = Field(default="", max_length=120)
+    category: str = Field(default="", max_length=40)
+    tag: str = Field(default="", max_length=40)
+    summary: str = Field(default="", max_length=600)
+    body: str = Field(default="", max_length=40000)
+    pros: List[str] = []
+    cons: List[str] = []
+    specs: List[Spec] = []
+    photo_labels: List[str] = []
+
+
+LANGS = ("es",)
+
+
 class ReviewIn(BaseModel):
     name: str = Field(min_length=1, max_length=120)
     slug: str = Field(default="", max_length=120)
@@ -47,6 +65,7 @@ class ReviewIn(BaseModel):
     vine: bool = False
     published: bool = True
     featured: bool = False
+    translations: Dict[str, Translation] = {}
 
 
 class Review(ReviewIn):
@@ -232,13 +251,37 @@ SEED = [
 ]
 
 
+TRANSLATIONS_FILE = Path(__file__).with_name("translations_es.json")
+
+
+async def import_translations():
+    """Aplica traduções do ficheiro translations_es.json (por slug) às reviews que ainda não têm espanhol."""
+    if not TRANSLATIONS_FILE.exists():
+        return
+    try:
+        items = json.loads(TRANSLATIONS_FILE.read_text(encoding="utf-8"))
+    except Exception as exc:
+        log.warning("translations_es.json inválido: %s", exc)
+        return
+    for slug, tr in items.items():
+        try:
+            data = Translation(**tr).model_dump()
+        except Exception as exc:
+            log.warning("Tradução inválida para %s: %s", slug, exc)
+            continue
+        await db.reviews.update_one(
+            {"slug": slug, "$or": [{"translations.es": {"$exists": False}}, {"translations.es.body": ""}]},
+            {"$set": {"translations.es": data}},
+        )
+
+
 async def seed_reviews():
     # Reviews antigas sem slug ganham um (migração)
     async for r in db.reviews.find({"$or": [{"slug": {"$exists": False}}, {"slug": ""}]}, {"_id": 0, "id": 1, "name": 1}):
         await db.reviews.update_one({"id": r["id"]}, {"$set": {"slug": await _unique_slug(r["name"], exclude_id=r["id"])}})
-    if await db.reviews.count_documents({}) > 0:
-        return
-    now = datetime.now(timezone.utc).isoformat()
-    for item in SEED:
-        review = Review(**ReviewIn(**item).model_dump(), id=str(uuid.uuid4()), created_at=now, updated_at=now)
-        await db.reviews.insert_one(review.model_dump())
+    if await db.reviews.count_documents({}) == 0:
+        now = datetime.now(timezone.utc).isoformat()
+        for item in SEED:
+            review = Review(**ReviewIn(**item).model_dump(), id=str(uuid.uuid4()), created_at=now, updated_at=now)
+            await db.reviews.insert_one(review.model_dump())
+    await import_translations()

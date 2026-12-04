@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { toast } from "sonner";
+import { useT } from "../../lib/i18n";
 
 export const EASE = [0.22, 1, 0.36, 1];
 
@@ -32,11 +33,12 @@ export const LogoMark = ({ size = 32 }) => (
   </svg>
 );
 
-export const PriceButton = ({ url, testId, label = "Ver preço", dark = true }) => {
+export const PriceButton = ({ url, testId, label, dark = true }) => {
+  const T = useT();
   const onClick = (e) => {
     if (!url || url === "#") {
       e.preventDefault();
-      toast("Link de oferta ainda não configurado", { description: "Adiciona o link da loja ou de afiliado no painel." });
+      toast(T.noLink, { description: T.noLinkDesc });
     }
   };
   return (
@@ -48,7 +50,7 @@ export const PriceButton = ({ url, testId, label = "Ver preço", dark = true }) 
       data-testid={testId}
       className={`group inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-medium transition-colors duration-300 ${dark ? "bg-[var(--ink)] text-[var(--on-ink)] hover:bg-[var(--accent)] hover:text-white" : "bg-white text-[#111] hover:bg-[var(--accent)] hover:text-white"}`}
     >
-      {label}
+      {label || T.seePrice}
       <ArrowUpRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
     </a>
   );

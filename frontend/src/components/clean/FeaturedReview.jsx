@@ -4,6 +4,7 @@ import { imgSrc } from "../../lib/api";
 import { Link } from "react-router-dom";
 import { Reveal, Label, PriceButton, EASE } from "./Base";
 import { formatScore } from "../../data/reviews";
+import { useLang, t, withLang } from "../../lib/i18n";
 
 const Gallery = ({ review }) => {
   const [active, setActive] = useState(0);
@@ -56,14 +57,17 @@ const List = ({ title, items, sign }) => (
   </div>
 );
 
-export const FeaturedReview = ({ review }) => (
+export const FeaturedReview = ({ review }) => {
+  const lang = useLang();
+  const T = t(lang);
+  return (
   <section id="destaque" data-testid="featured-review" className="py-24 sm:py-36">
     <div className="mx-auto max-w-7xl px-5 sm:px-8">
       <Reveal className="grid lg:grid-cols-12 gap-8 mb-14">
         <div className="lg:col-span-7">
-          <Label n="01">Review da semana</Label>
+          <Label n="01">{T.weekReview}</Label>
           <h2 className="font-display tracking-[-0.03em] text-4xl sm:text-6xl mt-6 leading-[1.02]">
-            Ela tira o ar. <em className="font-serif text-[var(--muted)]">Eu tirei as dúvidas.</em>
+            {T.featuredTitleA} <em className="font-serif text-[var(--muted)]">{T.featuredTitleB}</em>
           </h2>
         </div>
         <p className="lg:col-span-4 lg:col-start-9 self-end text-[var(--muted)] leading-relaxed">{review.summary}</p>
@@ -81,8 +85,8 @@ export const FeaturedReview = ({ review }) => (
             </p>}
           </div>
           <div className="mt-8 space-y-8">
-            {review.pros?.length > 0 && <List title="Prós" items={review.pros} sign="+" />}
-            {review.cons?.length > 0 && <List title="Contras" items={review.cons} sign="−" />}
+            {review.pros?.length > 0 && <List title={T.pros} items={review.pros} sign="+" />}
+            {review.cons?.length > 0 && <List title={T.cons} items={review.cons} sign="−" />}
           </div>
           <dl className="mt-8 grid grid-cols-2 gap-x-6 gap-y-4">
             {(review.specs || []).map(({ label, value }) => (
@@ -93,12 +97,13 @@ export const FeaturedReview = ({ review }) => (
             ))}
           </dl>
           <div className="mt-10 flex flex-wrap items-center gap-5">
-            <PriceButton url={review.price_url} testId="ver-preco-featured-button" label="Ver preço" />
-            <Link to={`/reviews/${review.slug}`} data-testid="featured-read-more" className="text-sm font-medium underline underline-offset-4 hover:text-[var(--accent)]">Ler a review completa</Link>
+            <PriceButton url={review.price_url} testId="ver-preco-featured-button" label={T.seePrice} />
+            <Link to={withLang(`/reviews/${review.slug}`, lang)} data-testid="featured-read-more" className="text-sm font-medium underline underline-offset-4 hover:text-[var(--accent)]">{T.readFull}</Link>
           </div>
-          {review.vine && <p className="mt-6 text-xs text-[var(--muted)] leading-relaxed">Produto oferecido para teste. Contém links de afiliado.</p>}
+          {review.vine && <p className="mt-6 text-xs text-[var(--muted)] leading-relaxed">{T.giftShort}</p>}
         </Reveal>
       </div>
     </div>
   </section>
 );
+};
