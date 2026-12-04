@@ -4,21 +4,66 @@
     "category": "Cocina",
     "tag": "Café portátil",
     "summary": "Una cafetera de espresso con batería que acepta cápsulas Nespresso, Dolce Gusto, café molido y monodosis ESE, y calienta el agua ella sola. La he usado en la oficina y de viaje durante 5 semanas.",
-    "pros": ["Acepta 4 tipos de café: Nespresso, Dolce Gusto, molido y ESE", "Calienta el agua sola, sin enchufe", "Se carga por USB-C", "Pequeña y fácil de llevar"],
-    "cons": ["Pocos cafés por carga partiendo de agua fría", "Varios adaptadores que guardar", "El tiempo de calentamiento"],
-    "specs": [
-      {"label": "Marca", "value": "BESCOST"},
-      {"label": "Tipo", "value": "cafetera de espresso portátil con batería"},
-      {"label": "Compatibilidad", "value": "cápsulas Nespresso Original, Dolce Gusto, café molido, monodosis ESE 44 mm"},
-      {"label": "Presión", "value": "20 bar (según la marca)"},
-      {"label": "Batería", "value": "9.600 mAh, carga por USB-C"},
-      {"label": "Agua por café", "value": "50 ml"},
-      {"label": "Temperatura", "value": "hasta 85 °C"},
-      {"label": "Calentamiento", "value": "unos 4 minutos con agua fría"},
-      {"label": "Funciones", "value": "preinfusión, calentar y extraer, solo extraer"},
-      {"label": "Dimensiones", "value": "7,2 × 7,2 × 22 cm"}
+    "pros": [
+      "Acepta 4 tipos de café: Nespresso, Dolce Gusto, molido y ESE",
+      "Calienta el agua sola, sin enchufe",
+      "Se carga por USB-C",
+      "Pequeña y fácil de llevar"
     ],
-    "photo_labels": ["Montada y encendida, con el indicador de batería", "La caja", "Todo lo que viene en la caja", "Los adaptadores para cápsulas y café molido", "Cuerpo y depósito de agua"],
+    "cons": [
+      "Pocos cafés por carga partiendo de agua fría",
+      "Varios adaptadores que guardar",
+      "El tiempo de calentamiento"
+    ],
+    "specs": [
+      {
+        "label": "Marca",
+        "value": "BESCOST"
+      },
+      {
+        "label": "Tipo",
+        "value": "cafetera de espresso portátil con batería"
+      },
+      {
+        "label": "Compatibilidad",
+        "value": "cápsulas Nespresso Original, Dolce Gusto, café molido, monodosis ESE 44 mm"
+      },
+      {
+        "label": "Presión",
+        "value": "20 bar (según la marca)"
+      },
+      {
+        "label": "Batería",
+        "value": "9.600 mAh, carga por USB-C"
+      },
+      {
+        "label": "Agua por café",
+        "value": "50 ml"
+      },
+      {
+        "label": "Temperatura",
+        "value": "hasta 85 °C"
+      },
+      {
+        "label": "Calentamiento",
+        "value": "unos 4 minutos con agua fría"
+      },
+      {
+        "label": "Funciones",
+        "value": "preinfusión, calentar y extraer, solo extraer"
+      },
+      {
+        "label": "Dimensiones",
+        "value": "7,2 × 7,2 × 22 cm"
+      }
+    ],
+    "photo_labels": [
+      "Montada y encendida, con el indicador de batería",
+      "La caja",
+      "Todo lo que viene en la caja",
+      "Los adaptadores para cápsulas y café molido",
+      "Cuerpo y depósito de agua"
+    ],
     "body": "## Para quién es\n\nPara quien no renuncia a un espresso fuera de casa: en el coche, en la oficina, de camping o de viaje. Tiene el tamaño de un termo pequeño (unos 22 cm) y funciona con batería, así que no necesita enchufe ni agua caliente.\n\nLa recibí gratis para probarla y la he usado a diario durante 5 semanas.\n\n## Qué viene en la caja\n\nEl cuerpo con la batería, el depósito de agua (que también hace de vaso), los adaptadores para los distintos tipos de café, un cable USB-C, una bolsa de transporte y el manual.\n\n## Cómo funciona\n\nLos botones son sencillos y las instrucciones vienen impresas en el propio cuerpo:\n\n- **Pulsar una vez:** calienta el agua fría y prepara el café.\n- **Mantener 2 segundos:** prepara el café sin calentar (para cuando ya has puesto agua caliente).\n- **Pulsar durante la extracción:** pausa.\n\nSegún la marca, usa 50 ml por café, calienta el agua hasta 85 °C en unos 4 minutos y trabaja a 20 bar, con preinfusión.\n\nEn mi caso tardó entre 4 y 5 minutos, y el café salió caliente.\n\n## El café\n\nNo soy experto en café, pero a mi mujer le gustó la calidad y la consistencia, que varía según el café que se use: cápsulas Nespresso, Dolce Gusto o café molido.\n\n## Batería\n\nLa batería es de 9.600 mAh y se carga por USB-C. La marca promete unos 5 cafés partiendo de agua fría. Si usas agua ya caliente, la batería da para muchos más, porque lo que más energía gasta es el calentamiento.\n\nCon una carga conseguí 4 cafés, y tardó 1 hora en cargarse.\n\n## Limpieza\n\nEs fácil de desmontar y lavar. Los adaptadores encajan bien.\n\n## Detalles\n\n- En la caja pone \"Protable\" en lugar de \"Portable\". No tiene importancia, pero muestra poco cuidado en el acabado del embalaje.\n\n## Veredicto\n\nPor lo que cuesta, y para quien quiere un café recién hecho sin tener que ir a una cafetería ni salir de la oficina, merece la pena. También va bien para quien hace viajes largos y necesita un café al momento para mantenerse despierto ;)"
   },
   "samsung-oled-s83h-48-tq48s83haexxc": {
@@ -26,22 +71,70 @@
     "category": "Imagen y sonido",
     "tag": "TV OLED",
     "summary": "El OLED más asequible de Samsung para 2026, ahora en 48 pulgadas. Negros perfectos, 120 Hz para consolas y un tamaño que cabe en un dormitorio o un despacho. Lo he probado en el salón durante 5 semanas.",
-    "pros": ["Negros perfectos y contraste OLED", "4 HDMI con 4K a 120 Hz, VRR, FreeSync Premium y G-SYNC", "Tamaño de 48\", poco habitual en OLED", "Antirreflejos"],
-    "cons": ["Sin Dolby Vision", "Clase energética G", "Cuesta dar con los ajustes de imagen e IA"],
-    "specs": [
-      {"label": "Modelo", "value": "TQ48S83HAEXXC (S83H, 2026)"},
-      {"label": "Pantalla", "value": "48\" OLED, 3840 × 2160 (4K)"},
-      {"label": "Procesador", "value": "NQ4 AI Gen2"},
-      {"label": "Frecuencia de actualización", "value": "hasta 120 Hz con VRR"},
-      {"label": "HDR", "value": "HDR10, HDR10+, HLG"},
-      {"label": "Juegos", "value": "ALLM, FreeSync Premium, G-SYNC, Gaming Hub"},
-      {"label": "Conexiones", "value": "4 HDMI (4K 120 Hz), eARC, 2 USB, Ethernet, óptica"},
-      {"label": "Inalámbrico", "value": "Wi-Fi 6E, Bluetooth 5.3"},
-      {"label": "Sonido", "value": "2 canales, Dolby Atmos, OTS Lite, Q-Symphony"},
-      {"label": "Sistema", "value": "Tizen (Google Cast, AirPlay, Bixby, Alexa)"},
-      {"label": "Clase energética", "value": "G"}
+    "pros": [
+      "Negros perfectos y contraste OLED",
+      "4 HDMI con 4K a 120 Hz, VRR, FreeSync Premium y G-SYNC",
+      "Tamaño de 48\", poco habitual en OLED",
+      "Antirreflejos"
     ],
-    "photo_labels": ["Foto propia · fondo desenfocado", "Perfil fino del panel OLED", "HDMI 1 y 2, LAN, óptica y antena", "2 USB y HDMI 3 (eARC) y 4", "Mando SolarCell incluido"],
+    "cons": [
+      "Sin Dolby Vision",
+      "Clase energética G",
+      "Cuesta dar con los ajustes de imagen e IA"
+    ],
+    "specs": [
+      {
+        "label": "Modelo",
+        "value": "TQ48S83HAEXXC (S83H, 2026)"
+      },
+      {
+        "label": "Pantalla",
+        "value": "48\" OLED, 3840 × 2160 (4K)"
+      },
+      {
+        "label": "Procesador",
+        "value": "NQ4 AI Gen2"
+      },
+      {
+        "label": "Frecuencia de actualización",
+        "value": "hasta 120 Hz con VRR"
+      },
+      {
+        "label": "HDR",
+        "value": "HDR10, HDR10+, HLG"
+      },
+      {
+        "label": "Juegos",
+        "value": "ALLM, FreeSync Premium, G-SYNC, Gaming Hub"
+      },
+      {
+        "label": "Conexiones",
+        "value": "4 HDMI (4K 120 Hz), eARC, 2 USB, Ethernet, óptica"
+      },
+      {
+        "label": "Inalámbrico",
+        "value": "Wi-Fi 6E, Bluetooth 5.3"
+      },
+      {
+        "label": "Sonido",
+        "value": "2 canales, Dolby Atmos, OTS Lite, Q-Symphony"
+      },
+      {
+        "label": "Sistema",
+        "value": "Tizen (Google Cast, AirPlay, Bixby, Alexa)"
+      },
+      {
+        "label": "Clase energética",
+        "value": "G"
+      }
+    ],
+    "photo_labels": [
+      "Foto propia · fondo desenfocado",
+      "Perfil fino del panel OLED",
+      "HDMI 1 y 2, LAN, óptica y antena",
+      "2 USB y HDMI 3 (eARC) y 4",
+      "Mando SolarCell incluido"
+    ],
     "body": "## Para quién es este televisor\n\nEl S83H es la puerta de entrada de Samsung al OLED en 2026. La versión de 48\" es la novedad de este año y cubre un hueco que hasta ahora era casi solo de LG: quien quiere imagen OLED en un dormitorio, un despacho o un salón pequeño, sin irse a las 55\".\n\nLo recibí gratis para probarlo y lo he usado en el salón durante 5 semanas, sobre todo para series, fútbol y consola.\n\n## Montaje y primer arranque\n\nLa caja protege bien el televisor, que es bastante ligero. Lo puse sobre las patas, pero también se puede colgar en la pared. La configuración fue rápida, porque solo uso aplicaciones.\n\n## Imagen\n\nAl ser OLED, cada píxel se enciende y se apaga solo, así que el negro es negro de verdad y no hay halos alrededor de los subtítulos. El procesador es el NQ4 AI Gen2, con reescalado a 4K por IA para los contenidos de menor resolución.\n\nDonde más se nota la calidad es viendo películas por la noche. De día no noté muchos reflejos, y tengo ventanas laterales. Con el fútbol noté algo de brillo alrededor de los jugadores, pero tras ajustar las opciones de imagen y de IA quedó normal y con buena calidad.\n\n- **HDR:** compatible con HDR10, HDR10+ y HLG. No tiene Dolby Vision (es una decisión de Samsung, no de este modelo).\n- **Pantalla:** con tratamiento antirreflejos.\n\n## Juegos\n\nTiene cuatro entradas HDMI y todas aceptan 4K a 120 Hz, con VRR, ALLM (modo de juego automático), FreeSync Premium y G-SYNC. Para PS5, Xbox Series X o PC no le falta nada importante.\n\nBuena calidad en juegos, sobre todo en 4K.\n\n## Sonido\n\nAltavoces de 2 canales con Dolby Atmos y Object Tracking Sound Lite. Basta para el día a día, los diálogos se oyen claros y, en mi caso, no hace falta barra de sonido. Si ya tienes una barra Samsung, la función Q-Symphony hace que suenen las dos a la vez.\n\n## Sistema y funciones\n\nFunciona con Tizen, con Google Cast, AirPlay y Samsung TV Plus. Incluye Vision AI Companion y funciones como el modo fútbol por IA y el amplificador de voz.\n\nLos menús van rápidos, también en las aplicaciones. El mando es pequeño pero práctico.\n\n## Consumo\n\nLa etiqueta energética es de clase G. Es la clase más baja de la escala, pero es habitual en televisores OLED con HDR.\n\n## Veredicto\n\nLo recomiendo, aunque comparado con los televisores no OLED que he probado no se nota mucha diferencia, salvo en los negros. Pero si buscas un OLED con buena calidad de imagen en este tamaño, los ~819 € merecen la pena."
   },
   "cadeira-ergonomica-jupplies": {
@@ -49,20 +142,63 @@
     "category": "Casa y oficina",
     "tag": "Silla de oficina",
     "summary": "Esta silla de oficina cuesta unos 90 € e incluye soporte lumbar, reposacabezas, reclinación hasta 120° y respaldo de malla. La he usado en casa para comprobar si la comodidad y la construcción están a la altura de lo que promete.",
-    "pros": ["Montaje sencillo, con piezas etiquetadas", "Soporte lumbar y reclinación hasta 120°", "Respaldo y reposacabezas de malla, frescos con calor", "Reposabrazos abatibles para guardarla bajo la mesa", "Muchas funciones por menos de 90 €"],
-    "cons": ["Estructura principalmente de plástico rígido", "Algunos compradores mencionan holgura en el reposacabezas", "Indicada solo hasta 1,80 m de altura"],
+    "pros": [
+      "Montaje sencillo, con piezas etiquetadas",
+      "Soporte lumbar y reclinación hasta 120°",
+      "Respaldo y reposacabezas de malla, frescos con calor",
+      "Reposabrazos abatibles para guardarla bajo la mesa",
+      "Muchas funciones por menos de 90 €"
+    ],
+    "cons": [
+      "Estructura principalmente de plástico rígido",
+      "Algunos compradores mencionan holgura en el reposacabezas",
+      "Indicada solo hasta 1,80 m de altura"
+    ],
     "specs": [
-      {"label": "Marca", "value": "JUPPLIES"},
-      {"label": "Respaldo", "value": "Malla, con soporte lumbar"},
-      {"label": "Reposacabezas", "value": "Malla, regulable"},
-      {"label": "Reclinación", "value": "Hasta 120°"},
-      {"label": "Reposabrazos", "value": "Acolchados, abatibles"},
-      {"label": "Altura del asiento", "value": "Regulable con pistón de gas"},
-      {"label": "Base", "value": "5 radios, ruedas de 360°"},
-      {"label": "Peso máximo", "value": "120 kg"},
-      {"label": "Altura recomendada", "value": "150 a 180 cm"},
-      {"label": "Peso", "value": "15 kg"},
-      {"label": "Colores", "value": "Negro, gris, rosa, verde"}
+      {
+        "label": "Marca",
+        "value": "JUPPLIES"
+      },
+      {
+        "label": "Respaldo",
+        "value": "Malla, con soporte lumbar"
+      },
+      {
+        "label": "Reposacabezas",
+        "value": "Malla, regulable"
+      },
+      {
+        "label": "Reclinación",
+        "value": "Hasta 120°"
+      },
+      {
+        "label": "Reposabrazos",
+        "value": "Acolchados, abatibles"
+      },
+      {
+        "label": "Altura del asiento",
+        "value": "Regulable con pistón de gas"
+      },
+      {
+        "label": "Base",
+        "value": "5 radios, ruedas de 360°"
+      },
+      {
+        "label": "Peso máximo",
+        "value": "120 kg"
+      },
+      {
+        "label": "Altura recomendada",
+        "value": "150 a 180 cm"
+      },
+      {
+        "label": "Peso",
+        "value": "15 kg"
+      },
+      {
+        "label": "Colores",
+        "value": "Negro, gris, rosa, verde"
+      }
     ],
     "photo_labels": [],
     "body": "## Una nota antes de empezar\nCompré esta silla y la uso en casa desde hace dos semanas, sobre todo para trabajar con el ordenador.\n\n## Por qué esta silla está en todas partes\nEs la más vendida en la categoría de sillas de oficina de Amazon.es, con más de mil compras al mes. Por menos de 90 € promete lo que suele verse en sillas bastante más caras: soporte lumbar, reposacabezas regulable, respaldo reclinable y malla transpirable.\n\n## Montaje\nLlega desmontada en una caja de unos 15 kg. Las piezas y los tornillos vienen etiquetados y las herramientas están incluidas. Es lo que más elogian los compradores, y también fue mi experiencia: en los 30 minutos que tardé en montarla no tuve ninguna dificultad.\n\n## Diseño y materiales\nEl respaldo es alto y de malla, con una zona central más abierta y, por detrás, un soporte lumbar con dos almohadillas que se ven a través de la malla. El reposacabezas también es de malla, con dos aberturas, y va sujeto a una varilla central regulable. El asiento está acolchado y forrado con el mismo tejido de malla.\nLos reposabrazos están acolchados y se abaten hacia arriba, lo que permite meter la silla bajo la mesa o sentarse con las piernas cruzadas. Debajo hay una palanca para la altura, un pistón de gas cromado y una base de cinco radios con ruedas dobles.\nLa estructura es principalmente de plástico rígido. Por detrás, el respaldo tiene un marco en Y que le da rigidez.\n\n## Comodidad en el día a día\nLa espalda, la zona lumbar y el asiento son cómodos, y se puede estar sentado varias horas sin problemas.\nEl reposacabezas tiene algo de holgura; es mi crítica.\n\n## Ajustes\n- **Altura del asiento**, con la palanca del lado derecho.\n- **Reclinación del respaldo** hasta 120°, para trabajar recto o recostarse.\n- **Reposacabezas** regulable en altura y ángulo.\n- **Reposabrazos abatibles**, que suben para guardar la silla bajo la mesa.\n\n## Qué dicen otros compradores\nLa media es de 4,3 sobre 5 estrellas: el 66 % da la nota máxima y el 6 % la mínima. Elogian el montaje sencillo, la comodidad en jornadas largas y la malla fresca cuando hace calor. Las críticas más repetidas son la holgura del reposacabezas, el uso de mucho plástico duro, unos reposabrazos algo cortos y dudas sobre la robustez para quien pesa más de 85 kg, aunque el fabricante indica 120 kg.\n\n## Para quién tiene sentido\nPara quien trabaja o estudia en casa varias horas al día y quiere una silla con ajustes de verdad sin pasar de 100 €. Está indicada para personas de entre 1,50 y 1,80 m. Quien sea más alto, o pese bastante más de 85 kg, debería mirar también modelos más robustos.\n\n## ¿Merece la pena?\nLa recomiendo para quien busca durabilidad a buen precio."
@@ -72,19 +208,39 @@
     "category": "Tecnología",
     "tag": "Auriculares traductores",
     "summary": "Auriculares abiertos que sirven para música y llamadas en el día a día y traducen conversaciones en tiempo real en 54 idiomas, a través de la app de Timekettle. Ligeros y cómodos, con cuatro modos de traducción. La traducción sin conexión no incluye el portugués.",
-    "pros": ["Sirven para música y llamadas, no solo para traducir", "Ligeros (6,9 g cada uno) y abiertos: dejan oír lo que pasa alrededor", "Cuatro modos de traducción, incluidas llamadas y vídeos", "54 idiomas y 108 acentos", "Hasta 8 horas de música por carga, 35 horas con el estuche"],
-    "cons": ["La traducción sin conexión no incluye el portugués", "Aíslan poco del ruido exterior", "Dependen siempre de la app del móvil"],
+    "pros": [
+      "Sirven para música y llamadas, no solo para traducir",
+      "Ligeros (6,9 g cada uno) y abiertos: dejan oír lo que pasa alrededor",
+      "Cuatro modos de traducción, incluidas llamadas y vídeos",
+      "54 idiomas y 108 acentos",
+      "Hasta 8 horas de música por carga, 35 horas con el estuche"
+    ],
+    "cons": [
+      "La traducción sin conexión no incluye el portugués",
+      "Aíslan poco del ruido exterior",
+      "Dependen siempre de la app del móvil"
+    ],
     "specs": [],
     "photo_labels": [],
-    "body": "## Para qué sirven y para quién son\nLos LiveTalk intentan ser dos cosas a la vez: unos auriculares normales para música y llamadas, y un intérprete de bolsillo para cuando hablas con alguien en otro idioma. Tienen sentido para quien viaja, estudia o trabaja con gente de otros países y no quiere llevar un traductor aparte.\n\n## Qué viene en la caja\nEl estuche de carga con los dos auriculares y la guía rápida, con el código QR para descargar la app Timekettle. La conexión es por Bluetooth y la app guía el emparejamiento paso a paso.\n\n## Diseño y comodidad\nSon abiertos, con gancho de oreja: no entran en el canal auditivo, así que sigues oyendo lo que pasa alrededor, algo útil en la calle o en una conversación. Cada auricular pesa 6,9 g.\n[Comodidad tras varias horas y si se mantienen firmes al caminar o hacer ejercicio.]\n\n## Los cuatro modos de traducción\nTodos se eligen en la app:\n- **Cara a cara**: el móvil se coloca entre las dos personas y la conversación se traduce en los dos sentidos.\n- **Escucha en directo**: lo que se dice alrededor en otro idioma se traduce y se oye en los auriculares; útil en visitas guiadas, clases o reuniones.\n- **Traducción de llamadas**: traduce las dos partes de una llamada, y la otra persona no necesita la app.\n- **Traducción multimedia**: traduce el audio de vídeos o reuniones en línea mientras lo escuchas con los auriculares.\n\nSon 54 idiomas y 108 acentos con internet. Sin conexión funciona en 8 idiomas, pero el portugués no está entre ellos.\n\n## En la práctica\n[En qué situación los usó: idioma, lugar y modo.]\n[Rapidez y calidad de la traducción.]\n[Calidad del sonido en música y llamadas.]\n\n## Batería\nSegún Timekettle, más de 4 horas de traducción continua o hasta 8 horas de música por carga, y 35 horas de música contando con el estuche. Diez minutos de carga dan unas 2,5 horas.\n[Duración en su uso.]\n\n## Qué podría mejorar\nAl ser abiertos, aíslan poco del ruido exterior y en sitios ruidosos hay que subir el volumen. Sin conexión, el portugués se queda fuera de la traducción. Y toda la traducción depende de la app del móvil.\n\n## ¿Merecen la pena?\n[Su conclusión: para quién los recomienda y si sustituyen a unos auriculares normales en el día a día.]"
+    "body": "## Para qué sirven y para quién son\nLos LiveTalk intentan ser dos cosas a la vez: unos auriculares normales para música y llamadas, y un intérprete de bolsillo para cuando hablas con alguien en otro idioma. Tienen sentido para quien viaja, estudia o trabaja con gente de otros países y no quiere llevar un traductor aparte.\n\n## Qué viene en la caja\nEl estuche de carga con los dos auriculares y la guía rápida, con el código QR para descargar la app Timekettle. La conexión es por Bluetooth y la app guía el emparejamiento paso a paso.\n\n## Diseño y comodidad\nSon abiertos, con gancho de oreja: no entran en el canal auditivo, así que sigues oyendo lo que pasa alrededor, algo útil en la calle o en una conversación. Cada auricular pesa 6,9 g.\nTras unas horas resultan menos cómodos, pero se mantienen firmes al caminar o hacer ejercicio.\n\n## Los cuatro modos de traducción\nTodos se eligen en la app:\n- **Cara a cara**: el móvil se coloca entre las dos personas y la conversación se traduce en los dos sentidos.\n- **Escucha en directo**: lo que se dice alrededor en otro idioma se traduce y se oye en los auriculares; útil en visitas guiadas, clases o reuniones.\n- **Traducción de llamadas**: traduce las dos partes de una llamada, y la otra persona no necesita la app.\n- **Traducción multimedia**: traduce el audio de vídeos o reuniones en línea mientras lo escuchas con los auriculares.\n\nSon 54 idiomas y 108 acentos con internet. Sin conexión funciona en 8 idiomas, pero el portugués no está entre ellos.\n\n## En la práctica\nLos usé para traducir del japonés al portugués, porque me voy a Japón y quería comprobar si funcionaban. Para la prueba puse un vídeo en japonés.\nLa traducción es bastante rápida, aunque creo que depende mucho de la velocidad de internet.\nEl sonido tiene buena calidad, tanto en música como en llamadas.\n\n## Batería\nSegún Timekettle, más de 4 horas de traducción continua o hasta 8 horas de música por carga, y 35 horas de música contando con el estuche. Diez minutos de carga dan unas 2,5 horas.\nNo los usé mucho tiempo para traducir, pero escuchando música la batería dura bastante.\n\n## Qué podría mejorar\nAl ser abiertos, aíslan poco del ruido exterior y en sitios ruidosos hay que subir el volumen. Sin conexión, el portugués se queda fuera de la traducción. Y toda la traducción depende de la app del móvil.\n\n## ¿Merecen la pena?\nSí, si los quieres sobre todo para escuchar música y traducir de vez en cuando. La traducción depende mucho de la velocidad de internet. Y si estás en otro país, ojo con los datos móviles: traducir durante mucho tiempo puede gastar bastantes datos.",
+    "rev": 2
   },
   "osram-batterycharge-1005": {
     "name": "OSRAM BATTERY charge 1005",
     "category": "Coche",
     "tag": "Cargador de batería",
     "summary": "Cargador inteligente de 5 A para baterías de 6 V y 12 V, incluidas AGM, EFB y litio. Lo probé en un Skoda Superb: se conecta en minutos, lo hace todo solo y además comprueba el alternador. Es lento con baterías grandes muy descargadas, pero ideal para mantener el coche a punto.",
-    "pros": ["Se conecta y lo hace todo solo, con un único botón", "Funciona con plomo, AGM, EFB y litio, a 6 V y 12 V", "Prueba del alternador integrada", "Modo de reparación para baterías sulfatadas", "Cables largos y bolsa de almacenamiento"],
-    "cons": ["5 A es lento para baterías grandes muy descargadas", "Indicador de carga solo en tramos del 25 %"],
+    "pros": [
+      "Se conecta y lo hace todo solo, con un único botón",
+      "Funciona con plomo, AGM, EFB y litio, a 6 V y 12 V",
+      "Prueba del alternador integrada",
+      "Modo de reparación para baterías sulfatadas",
+      "Cables largos y bolsa de almacenamiento"
+    ],
+    "cons": [
+      "5 A es lento para baterías grandes muy descargadas",
+      "Indicador de carga solo en tramos del 25 %"
+    ],
     "specs": [],
     "photo_labels": [],
     "body": "## Para qué sirve y para quién es\nUn cargador inteligente sirve para recuperar una batería débil y, sobre todo, para mantenerla cargada cuando el coche pasa días parado. Los coches actuales, con start-stop y mucha electrónica, gastan batería incluso apagados, y una batería que se descarga a menudo dura menos. El BATTERYcharge 1005 está pensado para coches, motos y vehículos pequeños, con baterías de entre 4 y 120 Ah.\n\n## Qué viene en la caja\nEl cargador, las pinzas de batería, un cable con conector rápido, el cable de alimentación con enchufe europeo y una bolsa para guardarlo todo. Los cables son largos, lo que ayuda cuando la batería está al fondo del vano motor.\n\n## Cómo funciona\nTodo se controla con un único botón:\n- **Tipo de batería**: se elige entre 12 V o 6 V y el tipo (SLA, AGM/EFB o litio LFP).\n- **Carga automática**: 9 fases para baterías de plomo, AGM y EFB, y un ciclo propio de 7 fases para litio. Al terminar pasa solo a mantenimiento.\n- **Indicador de carga**: cuatro luces muestran el 25, 50, 75 y 100 %.\n- **Prueba del alternador**: se pulsa dos veces el botón con el motor en marcha y una luz verde, roja o amarilla indica si el alternador carga bien.\n- **Modo de reparación**: manteniendo pulsado 4 segundos, intenta recuperar baterías sulfatadas.\n\n## La prueba en el Skoda Superb\nLo conecté a la batería del Skoda Superb, que es [tipo, p. ej.: AGM / EFB] de [capacidad, p. ej.: 70 Ah]. Bastó con elegir el tipo de batería y pulsar el botón; a partir de ahí no hubo que hacer nada más.\n[Cómo estaba la batería al principio y cuánto tardó en llegar al 100 %.]\n[Resultado de la prueba del alternador.]\n\n## Qué podría mejorar\nCon 5 A, cargar desde cero una batería grande y muy descargada lleva muchas horas; para eso existe el modelo de 10 A. Las luces muestran la carga en tramos del 25 %, sin valores exactos de tensión.\n\n## ¿Merece la pena?\nPara quien deja el coche parado varios días seguidos, o quiere saber si la batería y el alternador están bien antes del invierno, sí. Es sencillo de usar, acepta prácticamente todos los tipos de batería y la prueba del alternador es un extra útil que pocos cargadores de esta gama tienen."
@@ -94,18 +250,53 @@
     "category": "Cocina",
     "tag": "Envasadora al vacío",
     "summary": "Una envasadora versátil y compacta, con doble bomba, doble sellado, cortador y conexión para recipientes. El panel requiere unos días para acostumbrarse y la tapa cierra con algo de fuerza, pero nada de eso afecta al resultado.",
-    "pros": ["Compacta, cabe en cocinas pequeñas", "Doble bomba y doble sellado", "Cortador integrado para bolsas a medida", "Bandeja de líquidos extraíble", "Conexión para recipientes con válvula"],
-    "cons": ["Muchas opciones en el panel, lleva tiempo dominarlo", "La tapa exige presión para cerrarse"],
-    "specs": [
-      {"label": "Marca y modelo", "value": "CAREHABI AP-25"},
-      {"label": "Modos", "value": "6: Dry, Moist, Moist+, Soft, Pulse, Seal Only"},
-      {"label": "Bomba y sellado", "value": "Doble bomba, doble sellado"},
-      {"label": "Cortador", "value": "Integrado, deslizante"},
-      {"label": "Bandeja de líquidos", "value": "Extraíble"},
-      {"label": "Conexión externa", "value": "Recipientes y bolsas con válvula"},
-      {"label": "Incluido", "value": "5 bolsas, rollo, tubo, cable europeo"}
+    "pros": [
+      "Compacta, cabe en cocinas pequeñas",
+      "Doble bomba y doble sellado",
+      "Cortador integrado para bolsas a medida",
+      "Bandeja de líquidos extraíble",
+      "Conexión para recipientes con válvula"
     ],
-    "photo_labels": ["La AP-25", "La caja", "Lo que viene en la caja", "Recién desembalada"],
+    "cons": [
+      "Muchas opciones en el panel, lleva tiempo dominarlo",
+      "La tapa exige presión para cerrarse"
+    ],
+    "specs": [
+      {
+        "label": "Marca y modelo",
+        "value": "CAREHABI AP-25"
+      },
+      {
+        "label": "Modos",
+        "value": "6: Dry, Moist, Moist+, Soft, Pulse, Seal Only"
+      },
+      {
+        "label": "Bomba y sellado",
+        "value": "Doble bomba, doble sellado"
+      },
+      {
+        "label": "Cortador",
+        "value": "Integrado, deslizante"
+      },
+      {
+        "label": "Bandeja de líquidos",
+        "value": "Extraíble"
+      },
+      {
+        "label": "Conexión externa",
+        "value": "Recipientes y bolsas con válvula"
+      },
+      {
+        "label": "Incluido",
+        "value": "5 bolsas, rollo, tubo, cable europeo"
+      }
+    ],
+    "photo_labels": [
+      "La AP-25",
+      "La caja",
+      "Lo que viene en la caja",
+      "Recién desembalada"
+    ],
     "body": "## Para qué sirve y para quién es\nUna envasadora al vacío alarga la vida de los alimentos en la nevera y el congelador, y los ordena mejor: las bolsas quedan planas y se apilan sin desperdiciar espacio. La AP-25 tiene sentido para quien compra carne o pescado en cantidad y congela por raciones, prepara comidas para la semana o cocina al vacío (sous-vide). Si solo quieres cerrar un paquete de café de vez en cuando, basta con un modelo más sencillo.\n\n## Qué viene en la caja\nLa caja trae todo lo necesario para empezar: la envasadora con tapa de acero cepillado y pantalla LED, el cable de alimentación extraíble con enchufe europeo, cinco bolsas, un rollo de bolsa gofrada y el tubo para la conexión externa.\n\n## Los botones y los seis modos\nSeis modos y varios niveles de vacío, todos gestionados con cuatro botones:\n- **Food**: elige el tipo de alimento (Dry, Moist, Moist+ o Soft) y ajusta el vacío y el tiempo de sellado.\n- **Pulse**: vacío manual, para parar antes de aplastar pan, bizcochos o fruta.\n- **Seal Only**: sella sin sacar el aire. Sirve para hacer bolsas a partir del rollo.\n- **Start/Stop**: inicia el ciclo automático o lo interrumpe.\n\nAquí está la curva de aprendizaje. Son muchas combinaciones para cuatro botones, y en los primeros usos conviene tener el manual a mano. Una vez entiendes la lógica, se convierte en rutina.\n\n## Cómo es en el día a día\n### Sellado\nLa doble bomba saca el aire con firmeza y el doble sellado da más seguridad al cierre. Es lo que importa en una envasadora: una bolsa que se abre en el congelador estropea lo que hay dentro.\n\n### Cortador y bolsas a medida\nEl cortador se desliza a lo largo de la tapa y corta el rollo recto, sin tijeras. Con el modo Seal Only se sella el fondo y se hace una bolsa del tamaño exacto, lo que ahorra material.\n\n### Limpieza\nLos alimentos húmedos siempre acaban soltando algo de líquido. Aquí se queda en una bandeja que se saca y se lava aparte, en lugar de quedarse dentro del aparato.\n\n### Recipientes con válvula\nLa conexión externa permite sacar el aire de recipientes y bolsas con válvula, útil para lo que no conviene aplastar, como quesos frescos o sobras.\n\n### La tapa\nEs el punto menos logrado. Para cerrarla bien hay que apretar con cierta fuerza, y se nota cuando se sellan varias bolsas seguidas.\n\n## ¿Merece la pena?\nSí, para quien usa el vacío con frecuencia. La AP-25 reúne en un aparato compacto lo que normalmente solo se encuentra en modelos más grandes. El panel requiere unos días para acostumbrarse y la tapa podría cerrar con menos esfuerzo, pero ninguna de las dos cosas afecta al resultado final."
   }
 }
